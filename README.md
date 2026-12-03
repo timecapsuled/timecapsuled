@@ -7,7 +7,7 @@
 
 
 <p align="center"> 
-  <a 
-href="https://clockworks.atabook.org">𝒶tɑϐook</a>ㅤ৴ㅤ✙ㅤsiᧁn plspls
+siᧁnㅤ<a 
+href="https://clockworks.atabook.org">𝒶tɑϐook</a>ㅤ৴ㅤ✙ㅤ<a href="https://pronouns.cc/@eternalhourglass">𝒾ᥒ𝖿᥆</a
 
 ㅤ<p align="center">![](https://komarev.com/ghpvc/?username=timecapsuled&label=ℳokkᥱ+++&color=B07274)
